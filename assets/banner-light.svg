@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="QuanDH (rickymta): software engineer building .NET backends and Rust + Tauri desktop apps">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fff4ec"/></linearGradient>
+    <linearGradient id="ember" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff5f2e"/><stop offset=".55" stop-color="#ff9a3c"/><stop offset="1" stop-color="#ffd166"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#ff6b35" stop-opacity="0.22"/><stop offset="1" stop-color="#ff6b35" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1f2328" stroke-opacity="0.05"/></pattern>
+    <clipPath id="frame"><rect width="1200" height="400" rx="22"/></clipPath>
+  </defs>
+  <style>
+    .mono { font: 15px 'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace; }
+    .pill { font: 600 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #1f2328; }
+    .ember { animation: rise linear infinite; opacity: 0; }
+    @keyframes rise { 0% { transform: translateY(0); opacity: 0 } 15% { opacity: .9 } 100% { transform: translateY(-430px); opacity: 0 } }
+    .line { opacity: 0; animation: show .35s ease-out forwards; }
+    @keyframes show { from { opacity: 0; transform: translateX(-6px) } to { opacity: 1; transform: none } }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0 } }
+    .sheen { animation: sheen 5s ease-in-out infinite; }
+    @keyframes sheen { 0%,100% { opacity: .55 } 50% { opacity: 1 } }
+    @media (prefers-reduced-motion: reduce) { .ember { display: none } .line { animation: none; opacity: 1 } .cursor, .sheen { animation: none } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="400" fill="url(#bg)"/>
+    <rect width="1200" height="400" fill="url(#grid)"/>
+    <circle cx="1020" cy="40" r="360" fill="url(#glow)"/>
+    <circle cx="120" cy="420" r="260" fill="url(#glow)"/>
+    <circle class="ember" cx="40" cy="410" r="3.0" fill="#ff6b35" style="animation-duration:8.0s;animation-delay:-2.5s"/>
+    <circle class="ember" cx="857" cy="410" r="2.2" fill="#ff9a3c" style="animation-duration:8.3s;animation-delay:-9.0s"/>
+    <circle class="ember" cx="886" cy="410" r="2.2" fill="#ffd166" style="animation-duration:10.8s;animation-delay:-7.6s"/>
+    <circle class="ember" cx="955" cy="410" r="1.5" fill="#ff6b35" style="animation-duration:8.6s;animation-delay:-8.5s"/>
+    <circle class="ember" cx="822" cy="410" r="1.1" fill="#ff9a3c" style="animation-duration:10.8s;animation-delay:-5.6s"/>
+    <circle class="ember" cx="1073" cy="410" r="2.8" fill="#ffd166" style="animation-duration:6.9s;animation-delay:-6.2s"/>
+    <circle class="ember" cx="1074" cy="410" r="2.5" fill="#ff6b35" style="animation-duration:10.5s;animation-delay:-6.9s"/>
+    <circle class="ember" cx="1061" cy="410" r="3.0" fill="#ff9a3c" style="animation-duration:8.6s;animation-delay:-4.0s"/>
+    <circle class="ember" cx="978" cy="410" r="1.7" fill="#ffd166" style="animation-duration:7.1s;animation-delay:-3.6s"/>
+    <circle class="ember" cx="520" cy="410" r="1.6" fill="#ff6b35" style="animation-duration:12.6s;animation-delay:-6.7s"/>
+    <circle class="ember" cx="857" cy="410" r="2.9" fill="#ff9a3c" style="animation-duration:6.4s;animation-delay:-3.3s"/>
+    <circle class="ember" cx="668" cy="410" r="2.1" fill="#ffd166" style="animation-duration:9.0s;animation-delay:-2.3s"/>
+    <circle class="ember" cx="1058" cy="410" r="1.1" fill="#ff6b35" style="animation-duration:8.6s;animation-delay:-4.1s"/>
+    <circle class="ember" cx="784" cy="410" r="3.0" fill="#ff9a3c" style="animation-duration:9.6s;animation-delay:-2.0s"/>
+    <circle class="ember" cx="494" cy="410" r="1.6" fill="#ffd166" style="animation-duration:8.6s;animation-delay:-5.1s"/>
+    <circle class="ember" cx="412" cy="410" r="2.2" fill="#ff6b35" style="animation-duration:10.3s;animation-delay:-2.8s"/>
+    <circle class="ember" cx="1055" cy="410" r="2.0" fill="#ff9a3c" style="animation-duration:12.0s;animation-delay:-7.6s"/>
+    <circle class="ember" cx="750" cy="410" r="2.1" fill="#ffd166" style="animation-duration:9.5s;animation-delay:-8.3s"/>
+    <circle class="ember" cx="1092" cy="410" r="1.9" fill="#ff6b35" style="animation-duration:11.0s;animation-delay:-3.0s"/>
+    <circle class="ember" cx="697" cy="410" r="1.8" fill="#ff9a3c" style="animation-duration:8.3s;animation-delay:-4.7s"/>
+    <circle class="ember" cx="930" cy="410" r="2.9" fill="#ffd166" style="animation-duration:6.8s;animation-delay:-9.8s"/>
+    <circle class="ember" cx="127" cy="410" r="1.9" fill="#ff6b35" style="animation-duration:7.1s;animation-delay:-0.9s"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="399" rx="21.5" fill="none" stroke="#1f232814"/>
+
+  <text x="70" y="96" class="mono" fill="#59636e"><tspan fill="#ff6b35">~/rickymta</tspan> ❯ whoami</text>
+  <text x="66" y="178" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="76" font-weight="800" fill="url(#ember)" letter-spacing="-1.5">QuanDH</text>
+  <text x="70" y="224" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="23" fill="#1f2328">Software engineer · .NET backends &amp; Rust desktop apps</text>
+    <g transform="translate(70 252)"><rect width="93" height="34" rx="17" fill="#ff6b350f" stroke="#ff6b3540"/><text x="46.5" y="22" text-anchor="middle" class="pill">C# · .NET</text></g>
+    <g transform="translate(173 252)"><rect width="114" height="34" rx="17" fill="#ff6b350f" stroke="#ff6b3540"/><text x="57" y="22" text-anchor="middle" class="pill">Rust · Tauri</text></g>
+    <g transform="translate(297 252)"><rect width="158" height="34" rx="17" fill="#ff6b350f" stroke="#ff6b3540"/><text x="79" y="22" text-anchor="middle" class="pill">TypeScript · React</text></g>
+    <g transform="translate(465 252)"><rect width="165" height="34" rx="17" fill="#ff6b350f" stroke="#ff6b3540"/><text x="82.5" y="22" text-anchor="middle" class="pill">DDD · Microservices</text></g>
+  <rect class="sheen" x="70" y="318" width="64" height="3" rx="1.5" fill="url(#ember)"/>
+  <text x="70" y="350" class="mono" fill="#59636e">building the *-studio suite, one Tauri app at a time</text>
+
+  <g transform="translate(700 50)">
+    <rect width="440" height="300" rx="14" fill="#0d1117" stroke="#30363d"/>
+    <path d="M0 14a14 14 0 0 1 14-14h412a14 14 0 0 1 14 14v26H0z" fill="#161b22"/>
+    <circle cx="22" cy="20" r="5.5" fill="#ff5f57"/><circle cx="40" cy="20" r="5.5" fill="#febc2e"/><circle cx="58" cy="20" r="5.5" fill="#28c840"/>
+    <text x="220" y="25" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="12" fill="#6e7681">rickymta@studio: ~</text>
+    <text x="26" y="84" class="mono" fill="#e6edf3"><tspan fill="#ff6b35">❯</tspan> studio --list</text>
+      <g class="line" style="animation-delay:0.50s"><text x="26" y="128" class="mono"><tspan fill="#3fb950">✓</tspan> <tspan fill="#ffb37a">ssh-studio  </tspan><tspan fill="#9198a1">terminal + SFTP + keys</tspan></text></g>
+      <g class="line" style="animation-delay:0.85s"><text x="26" y="156" class="mono"><tspan fill="#3fb950">✓</tspan> <tspan fill="#ffb37a">git-studio  </tspan><tspan fill="#9198a1">visual git client</tspan></text></g>
+      <g class="line" style="animation-delay:1.20s"><text x="26" y="184" class="mono"><tspan fill="#3fb950">✓</tspan> <tspan fill="#ffb37a">curl-studio </tspan><tspan fill="#9198a1">API &amp; load testing</tspan></text></g>
+      <g class="line" style="animation-delay:1.55s"><text x="26" y="212" class="mono"><tspan fill="#3fb950">✓</tspan> <tspan fill="#ffb37a">db-studio   </tspan><tspan fill="#9198a1">12 database engines</tspan></text></g>
+      <g class="line" style="animation-delay:1.90s"><text x="26" y="240" class="mono"><tspan fill="#3fb950">✓</tspan> <tspan fill="#ffb37a">mail-studio </tspan><tspan fill="#9198a1">multi-account mail</tspan></text></g>
+      <g class="line" style="animation-delay:2.25s"><text x="26" y="268" class="mono"><tspan fill="#3fb950">✓</tspan> <tspan fill="#ffb37a">pos-studio  </tspan><tspan fill="#9198a1">point of sale, offline-first</tspan></text></g>
+    <g class="line" style="animation-delay:2.60s"><text x="26" y="306" class="mono" fill="#e6edf3"><tspan fill="#ff6b35">❯</tspan></text><rect class="cursor" x="44" y="293" width="9" height="17" fill="#ffb37a"/></g>
+  </g>
+</svg>

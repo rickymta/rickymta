@@ -1,0 +1,50 @@
+# Sinh thẻ "GitHub pulse" + con rắn contribution, đẩy lên branch `output` để README dùng.
+name: Profile assets
+
+on:
+  schedule:
+    - cron: "17 0 * * *" # 07:17 giờ Việt Nam mỗi ngày
+  workflow_dispatch:
+  push:
+    branches: [master, main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-assets
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Stats card
+        # METRICS_TOKEN (tuỳ chọn): PAT của bạn, để thống kê đầy đủ hơn GITHUB_TOKEN mặc định.
+        env:
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+        run: node scripts/build-stats.mjs "${{ github.repository_owner }}" dist/stats.svg
+
+      - name: Contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?palette=github-dark&color_snake=#ff7a3d&color_dots=#161b22,#4a1d0c,#8a3412,#d9541e,#ffb347
+            dist/snake-light.svg?palette=github-light&color_snake=#c2410c&color_dots=#ebedf0,#ffd8c2,#ffab80,#ff7a3d,#c2410c
+
+      - name: Publish to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: "chore: cập nhật thẻ thống kê và con rắn"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

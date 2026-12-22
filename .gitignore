@@ -1,0 +1,5 @@
+# Worktree và dữ liệu cục bộ của Claude Code
+.claude/
+
+# Kết quả build của workflow (được đẩy lên branch `output`, không commit vào đây)
+dist/
